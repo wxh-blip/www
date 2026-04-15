@@ -1,2 +1,2 @@
 # www
-none
+printf("hello world");
